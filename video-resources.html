@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+   <!-- Favicon -->
+<link rel="icon" type="image/png" href="assets/icons/favicon.png">
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <title>Video Resources | Terra Fx Academy</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/video-resources.css" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+<body>
+
+  <!-- Back Icon -->
+  <button class="back-icon" onclick="window.history.back()" aria-label="Go back to previous page">
+    <i class="fa-solid fa-arrow-left"></i>
+  </button>
+
+  <section class="video-resources">
+    <h1>Video Resources</h1>
+
+    <div class="video-grid">
+
+      <!-- VIDEO CARD 1 -->
+      <div class="video-card">
+        <iframe
+          src="https://www.youtube.com/embed/UYwjF9y6xdM"
+          title="Video Resource"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <!-- VIDEO CARD 2 -->
+      <div class="video-card">
+        <iframe
+          src="https://www.youtube.com/embed/qEss2AQmuI8"
+          title="Video Resource"
+          frameborder="0"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <!-- VIDEO CARD 3 -->
+      <div class="video-card">
+        <iframe
+          src="https://www.youtube.com/embed/5iEHsRja8u0"
+          title="Video Resource"
+          frameborder="0"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <!-- VIDEO CARD 4 -->
+      <div class="video-card">
+        <iframe
+          src="https://www.youtube.com/embed/lqVGBIxpYd0"
+          title="Video Resource"
+          frameborder="0"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+    </div>
+
+    <!-- SUBSCRIBE -->
+    <div class="subscribe">
+      <a href="https://youtube.com/@terrafxacademy?si=YZA-zpOEfaVEiChl" target="_blank" class="youtube-link">
+        <i class="fab fa-youtube"></i>
+        <span>Subscribe to our channel for more!</span>
+      </a>
+    </div>
+
+  </section>
+
+<footer id="footer"></footer>
+<script>
+  fetch('footer.html')
+    .then(response => response.text())
+    .then(data => document.getElementById('footer').innerHTML = data);
+</script>
+
+  <!-- Main Script -->
+  <script src="Js/main.js"></script>
+  <!-- Google Translate script (loads callback `googleTranslateElementInit`) -->
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+  <!-- Scroll to Top Button -->
+  <button id="scrollToTop" class="scroll-to-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+</body>
+</html>

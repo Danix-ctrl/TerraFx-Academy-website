@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Favicon -->
+<link rel="icon" type="image/png" href="assets/icons/favicon.png">
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+  <title>Terra Fx Academy</title>
+
+  <!-- Main Styles -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Font Awesome (icons if needed later) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  
+
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="false">
+    <div class="preloader-inner">
+      <div class="preloader-logo">
+        <img src="assets/images/terrafx-logo.svg" alt="Terra Fx Logo" />
+      </div>
+      <div class="preloader-spinner" aria-hidden="true"></div>
+      <div class="preloader-bar" aria-hidden="true">
+        <div class="preloader-progress" style="width:0%"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar">
+    <div class="nav-container">
+
+      <!-- Logo -->
+      <a href="index.html" class="logo">
+        <img src="assets/images/terrafx-logo.svg" alt="Terra Fx Academy Logo"/>
+      </a>
+
+      <!-- Mobile nav toggle -->
+      <button class="nav-toggle" aria-controls="main-navigation" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <!-- Navigation -->
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="#services">Our Services</a></li>
+
+          <!-- Dropdown -->
+          <li class="dropdown">
+            <a href="#resources">Resources</a>
+            <div class="dropdown-menu">
+              <a href="#ebook">E-book Resources</a>
+              <a href="video-resources.html">Video Resources</a>
+            </div>
+          </li>
+
+          <li><a href="#broker">Our Broker</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <section class="hero">
+
+    <!-- Animated chart background -->
+    <div class="hero-bg"></div>
+
+    <div class="hero-container">
+
+      <!-- Text Content -->
+      <div class="hero-content">
+        <h1>
+          Build Your Foundation.<br />
+          Master the Market.
+        </h1>
+
+        <p>
+          Lorem ipsum dolor sit amet consectetur. Mi eu id non turpis vitae lorem
+          odio. Erat in sed blandit diam erat. Amet leo faucibus odio etiam.
+          Tristique.
+        </p>
+
+        <a href="#community" class="btn-cta">
+          Join Our Community
+        </a>
+      </div>
+
+      <!-- Human Image -->
+      <div class="hero-image">
+        <img src="assets/images/hero-human.png" alt="Terra Fx Mentor"/>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="about-page" class="about-page">
+
+  <div class="about-wrapper">
+
+    <!-- LEFT CONTENT -->
+    <div class="about-text">
+      <h2>About Terra Fx Academy</h2>
+
+      <p class="lead">
+        Lorem ipsum dolor sit amet consectetur. Donec commodo rhoncus enim cras
+        consequat ut risus ut in. Sed nisi est aliquam orci.
+      </p>
+
+      <p>
+        Lorem ipsum dolor sit amet consectetur. Donec commodo rhoncus enim cras
+        consequat ut risus ut in. Sed nisi est aliquam orci. Eget purus sagittis
+        tincidunt dolor fermentum malesuada elementum nisi pretium. Consectetur
+        volutpat massa sodales aliquet aenean lacus. Eu est pretium nulla sed
+        lorem lacus sollicitudin. Eleifend facilisi senectus habitant tempor.
+      </p>
+
+      <p>
+        Donec commodo rhoncus enim cras consequat ut risus ut in. Sed nisi est
+        aliquam orci.
+      </p>
+    </div>
+
+    <!-- RIGHT IMAGE SLIDER -->
+    <div class="about-slider">
+
+      <div class="slider-track">
+        <img src="assets/images/about/about-1.jpg" alt="About image 1">
+        <img src="assets/images/about/about-2.jpg" alt="About image 2">
+        <img src="assets/images/about/about-3.jpg" alt="About image 3">
+        <img src="assets/images/about/about-4.jpg" alt="About image 4">
+        <img src="assets/images/about/about-5.jpg" alt="About image 5">
+      </div>
+
+      <!-- NAV ICONS -->
+      <button class="slider-btn prev">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+
+      <button class="slider-btn next">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="services-section" id="services">
+  <h2 class="services-title">Our Services</h2>
+
+  <div class="services-container">
+    <!-- LEFT: SERVICE CARDS -->
+    <div class="services-grid">
+      <a href="services.html#copy-trading" class="service-card">
+        <div class="card-border"></div>
+        <img src="https://cdn-icons-png.flaticon.com/512/2331/2331941.png" alt="Copy Trading">
+        <p>Copy Trading</p>
+      </a>
+
+      <a href="services.html#account-management" class="service-card">
+        <div class="card-border"></div>
+        <img src="https://cdn-icons-png.flaticon.com/512/2721/2721296.png" alt="Account Management">
+        <p>Account Management</p>
+      </a>
+
+      <a href="services.html#mentorship" class="service-card">
+        <div class="card-border"></div>
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Mentorship">
+        <p>Mentorship</p>
+      </a>
+
+      <a href="services.html#signal-provision" class="service-card">
+        <div class="card-border"></div>
+        <img src="https://cdn-icons-png.flaticon.com/512/3208/3208676.png" alt="Signal Provision">
+        <p>Signal Provision</p>
+      </a>
+    </div>
+
+    <!-- RIGHT: HUMAN IMAGE -->
+    <div class="services-image">
+      <img src="assets/images/services-human.png" alt="Terra FX Mentor">
+    </div>
+  </div>
+</section>
+
+<section class="highlights-section">
+  <!-- Background image -->
+  <div class="highlights-bg">
+    <div class="bg-image bg-1"></div>
+    <div class="bg-image bg-2"></div>
+    <div class="bg-image bg-3"></div>
+    <div class="bg-image bg-4"></div>
+    <div class="bg-image bg-5"></div>
+    <div class="bg-image bg-6"></div>
+  </div>
+
+  <div class="highlights-container">
+    <!-- Text Content -->
+    <div class="highlights-text">
+      <h2>Highlights of our previous event</h2>
+      <p>
+        Lorem ipsum dolor sit amet consectetur. Id quisque nunc habitant integer sit.
+        Semper mauris convallis urna interdum iaculis cras donec libero vulputate.
+        Orci in nisl est fames. Dignissim nec leo in pharetra.
+        Praesent nunc viverra est lobortis massa enim amet.
+      </p>
+    </div>
+
+    <!-- Video Embed -->
+    <div class="highlights-video">
+      <div class="video-wrapper">
+        <iframe
+          src="https://www.youtube.com/embed/wDchsz8nmbo"
+          title="Terra Fx Academy Event Highlight"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="broker" class="broker-section">
+  <canvas class="broker-canvas"></canvas>
+
+  <div class="broker-inner">
+    <h1 class="broker-heading">The Broker we use</h1>
+
+    <div class="broker-row">
+      <div class="broker-left">
+        <img src="assets/images/market4you-broker.jpg" alt="Market4You Broker">
+      </div>
+
+      <div class="broker-right">
+        <h2 class="broker-name">Market4you</h2>
+
+      <p>
+        Markets4you is a globally recognized broker with over 17 years of experience and a massive community of nearly 3 million traders.
+      </p>
+
+      <p>
+        The platform offers an elite trading environment featuring ultra-fast execution, competitive spreads, and flexible leverage of up to 1:1000.
+      </p>
+
+      <p>
+        It is highly trusted for its transparent service, instant withdrawal system, and world-class copy-trading features that empower every investor.
+      </p>
+
+      <a href="#" class="broker-cta">Join us and trade smart......</a>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="testimonials-section">
+  <h2 class="testimonials-title">
+    Success Story from the Terra Community
+  </h2>
+
+  <div class="testimonials-wrapper">
+    <!-- Prev Button -->
+    <button class="testimonial-btn prevs-btn" aria-label="Previous testimonial">
+      <i class="fa-solid fa-chevron-left"></i>
+    </button>
+
+    <!-- Slider -->
+    <div class="testimonials-slider">
+      <div class="testimonials-track">
+
+        <!-- CARD 1 -->
+        <div class="testimonial-card">
+          <img src="assets/images/testimonial-01.jpg" alt="Student 1">
+          <div>
+            <h4> Uchechukwu Samuel Amuji </h4>
+            <p>Before Terra FX, I was a complete novice, but the mentorship here helped me finally master the difference between Forex, Crypto, and Affiliate Marketing. Since graduating one year ago, I have successfully flipped a $10 account to $100—an incredible journey here in Nigeria.</p>
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="testimonial-card">
+          <img src="assets/images/testimonial-1.jpg" alt="Student 2">
+          <div>
+            <h4>Student Name</h4>
+            <p>Rhoncus id a faucibus enim eu sit cursus. Consequat amet molestie.</p>
+          </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="testimonial-card">
+          <img src="assets/images/testimonial-1.jpg" alt="Student 3">
+          <div>
+            <h4>Student Name</h4>
+            <p>Dignissim bibendum vitae tristique turpis amet ultrices.</p>
+          </div>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="testimonial-card">
+          <img src="assets/images/testimonial-1.jpg" alt="Student 4">
+          <div>
+            <h4>Student Name</h4>
+            <p>Praesent nunc viverra est lobortis massa enim amet.</p>
+          </div>
+        </div>
+
+        <!-- CARD 5 -->
+        <div class="testimonial-card">
+          <img src="assets/images/testimonial-1.jpg" alt="Student 5">
+          <div>
+            <h4>Student Name</h4>
+            <p>Semper mauris convallis urna interdum iaculis.</p>
+          </div>
+        </div>
+
+        <!-- CARD 6 -->
+        <div class="testimonial-card">
+          <img src="assets/images/testimonial-1.jpg" alt="Student 6">
+          <div>
+            <h4>Student Name</h4>
+            <p>Elementum facilisis senectus habitant tempor.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Next Button -->
+    <button class="testimonial-btn nexts-btn" aria-label="Next testimonial">
+      <i class="fa-solid fa-chevron-right"></i>
+    </button>
+  </div>
+
+  <div class="testimonials-cta">
+    <h3>The market is waiting. Are you Ready!</h3>
+    <a href="#community" class="cta-button" role="button">Join our Amazing community</a>
+  </div>
+</section>
+
+<footer class="footer">
+
+  <div class="footer-grid">
+
+    <!-- BRAND -->
+    <div class="footer-col brand">
+      <a href="index.html" aria-label="Terra Fx Academy home">
+        <img src="assets/images/terrafx-logo.svg" alt="Terra FX Logo" class="footer-logo">
+      </a>
+
+      <p class="brand-text">
+        Our strategy delivers the best trading opportunities in the financial markets
+        while cutting your risk low to maximize profit.
+      </p>
+
+      <p class="follow-title">Follow us</p>
+
+      <div class="social-links">
+        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+    </div>
+
+    <!-- LINKS + LOCATION -->
+    <div class="footer-col">
+      <h4>About Us</h4>
+      <l><a href="#about">About</a></l> 
+      <a href="video-resources.html">Resources</a>
+      <a href="services.html">Services</a>
+
+      <h4 class="mt">Location</h4>
+
+<p class="location-text">
+  Lorem ipsum dolor sit amet consectetur.
+  Purus risus metus consequat habitant
+  donec et. Una sed.
+</p>
+
+<p class="location-text">
+  Lorem ipsum dolor sit amet consectetur.
+  Purus risus metus consequat habitant
+  donec et. Una sed.
+</p>
+
+    </div>
+
+    <!-- SPONSOR -->
+    <div class="footer-col">
+      <h4>Sponsored By</h4>
+      <a href="https://www.markets4you.com/ng/" target="_blank" rel="noopener noreferrer" aria-label="Sponsor website">
+        <img src="assets/images/sponsor-logo.svg" alt="Sponsor Logo" class="sponsor-logo">
+      </a>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <p>+234907397777</p>
+      <p>+2349075134511</p>
+
+      <h4 class="mt">Email</h4>
+      <p>Terrafx@gmail.com</p>
+
+      <h4 class="mt">Choose country</h4>
+      <div id="google_translate_element"></div>
+    </div>
+
+  </div>
+
+  <!-- BOTTOM -->
+  <div class="footer-bottom">
+    <p class="disclaimer">
+      <span class="disclaimer-label">Disclaimer:</span> This site contains strictly Educational materials for Leverage Trading.
+      No form of solicitation or other guarantee is intended. Trading and/or investing
+      in leveraged products comes with a substantial amount of risk and you may lose
+      part or all of your investments. Be Advised.
+    </p>
+
+    <p class="copyright">
+      Terra Fx Trading Academy | Copyright ©2026 All rights reserved <br>
+      Developed by <a href="#" target="_blank">DANIX</a>
+    </p>
+  </div>
+
+</footer>
+
+ 
+  <!-- Main Script -->
+  <script src="Js/main.js"></script>
+  <!-- Google Translate script (loads callback `googleTranslateElementInit`) -->
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+  <!-- Scroll to Top Button -->
+  <button id="scrollToTop" class="scroll-to-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+</body>
+</html>

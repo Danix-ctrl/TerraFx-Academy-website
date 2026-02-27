@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #efefef !important;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.services-page {
+  max-width: 900px;
+  margin: 50px;
+  padding: 60px 20px;
+  position: relative;
+}
+
+.services-page h1 {
+  font-size: 32px;
+  margin-bottom: 40px;
+    color: #062f2f;
+}
+
+/* SERVICE BLOCK */
+.service-block {
+  margin-bottom: 50px;
+  padding: 20px;
+  border-radius: 8px;
+  transition: transform 0.4s ease, background 0.4s ease;
+}
+
+.service-block:hover {
+  transform: scale(1.13);
+  background: rgba(0, 0, 0, 0.03);
+}
+
+.service-block h2 {
+  font-size: 22px;
+  color: #00c9a7;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.service-block p {
+  margin-top: 12px;
+  line-height: 1.6;
+  color: #111;
+}
+
+/* ACTIVE UNDERLINE */
+.active-underline {
+  position: absolute;
+  height: 6px;
+  width: 360px;
+  background: linear-gradient(90deg, #25F4EE, #FFCF5C);
+  border-radius: 10px;
+  transition: top 1s ease, width 1s ease, opacity 1s ease, left 1s ease;
+  opacity: 0;
+}
+
+/* SIGNAL PROVISION SPECIAL BAR - REMOVED */
+/* .service-block.highlight h2::after {
+  content: "";
+  display: block;
+  height: 6px;
+  width: 100%;
+  background: linear-gradient(90deg, #FFCF5C, #25F4EE);
+  margin-top: 6px;
+} */
+
+/* BACK ICON */
+.back-icon {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 999;
+  background: linear-gradient(90deg, #25F4EE, #FFCF5C);
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 15px rgba(37, 244, 238, 0.3);
+}
+
+.back-icon:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(37, 244, 238, 0.5);
+}
+
+.back-icon i {
+  color: #000;
+  font-size: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .services-page h1 {
+    font-size: 26px;
+  }
+  .service-block h2 {
+    font-size: 20px;
+  }
+}
